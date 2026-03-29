@@ -1,0 +1,44 @@
+[
+  {
+    "dataset": "synthetic_powerlaw",
+    "k": 30,
+    "alpha_w": 0.5,
+    "beta_w": 0.5,
+    "n_nodes": 500,
+    "n_edges": 851,
+    "rho_original": 3.2678088764422526,
+    "source": 0,
+    "sonic": {
+      "delta_rho": 3.247034674332796,
+      "I_T": 99.2,
+      "T_contain": null,
+      "time_s": 0.09548234939575195,
+      "source_acc": {
+        "1": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "removed": [
+        0,
+        1,
+        2
+      ]
+    },
+    "dino": {
+      "delta_rho": 3.243025127891616,
+      "I_T": 99.2,
+      "T_contain": null,
+      "time_s": 0.06180071830749512
+    },
+    "degree": {
+      "delta_rho": 3.2678079651319045,
+      "I_T": 79.8
+    },
+    "katz": {
+      "delta_rho": 3.2667355508621307
+    },
+    "pagerank": {
+      "delta_rho": 3.267807823546189
+    }
+  }
+]
